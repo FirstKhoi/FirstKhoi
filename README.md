@@ -129,10 +129,10 @@ $ python -m notworle.stats --source github --live
 
   metric                        value       updated (UTC)
   ─────────────────────────────  ──────────  ────────────────────
-  current_streak_days             0           2026-11-28 06:59
-  contributions_this_week         19
+  current_streak_days             77          2026-11-28 19:44
+  contributions_this_week         20
   repos_touched_7d                2
-  last_active_at                  2026-11-27
+  last_active_at                  2026-11-28
 
   source: github graphql api · auto-regenerated every 12h
 ```
