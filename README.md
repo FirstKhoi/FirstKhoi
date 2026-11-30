@@ -129,8 +129,8 @@ $ python -m notworle.stats --source github --live
 
   metric                        value       updated (UTC)
   ─────────────────────────────  ──────────  ────────────────────
-  current_streak_days             78          2026-11-29 20:09
-  contributions_this_week         20
+  current_streak_days             0           2026-11-30 07:10
+  contributions_this_week         16
   repos_touched_7d                2
   last_active_at                  2026-11-29
 
