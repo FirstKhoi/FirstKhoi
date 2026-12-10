@@ -1,6 +1,6 @@
 # Luong Nhat Khoi
 
-CS / Data Science student from Vietnam, working on computer vision and deep learning.
+Undergraduate student from Vietnam, working on computer vision and deep learning.
 
 [LinkedIn](https://www.linkedin.com/in/luong-nhat-khoi/) · [Email](mailto:luongnhatkhoi2803@gmail.com)
 
